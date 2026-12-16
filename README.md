@@ -82,7 +82,6 @@ I am a **Computer Science (Hons) graduate** passionate about bridging **software
 | **Inventory & Catalog Management System** | Business Digitalisation | `PHP` `JavaScript` `MySQL` | End-to-end CRUD product catalog and stock control system built for live commercial operations. |
 | **FoodHunt Discovery App** | Mobile Engineering | `Java` `Android Studio` `Firebase` `Maps SDK` | Location-aware restaurant discovery mobile application with real-time Firestore sync and authentication. |
 
-*(Tip: Replace the project names above with direct markdown links `[Project Name](https://github.com/Dan1elHak1m/repo-name)` once pinned!)*
 
 ---
 
